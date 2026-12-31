@@ -1,60 +1,56 @@
-# Hi, I'm Williams Jasper Millionaire
+# Williams Jasper Millionaire
 
-**Software Developer | Cybersecurity Practitioner | Roblox Game Developer | ICT & Network Support**
+**Full-Stack Software Developer | React · Next.js · TypeScript · Supabase | Cybersecurity Practitioner**
 
-I build web applications, explore game systems in Roblox Studio, and develop practical skills in cybersecurity, networking, and IT support. I also work on programming-related data annotation and coding evaluation tasks.
+I build responsive websites, database-backed web applications, business dashboards, booking systems and interactive digital experiences. I bring 5 years of web development experience and 4 years of cybersecurity practice to projects, with a focus on maintainable code, usability and security-conscious engineering.
 
-## What I work on
+**Available for freelance projects and remote agency collaborations.**
 
-- **Web development:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap, PHP, Node.js, Python, Django, MySQL, and PostgreSQL.
-- **Cybersecurity:** web application security, OWASP Top 10, vulnerability analysis, security labs, and authorized testing.
-- **Networking & ICT:** TCP/IP, DNS, DHCP, NAT, LAN/WAN setup, troubleshooting, Linux, Windows, and Cisco Packet Tracer.
-- **Roblox development:** building a **Flood Rescue Simulation** game in Roblox Studio using Luau. This project is currently in development; its source repository and public demo are not yet linked here.
+[View my portfolio](https://codebywilliams.vercel.app/) · [Explore my work](https://codebywilliams.vercel.app/work) · [Contact me](mailto:williamsmillionaire9@gmail.com)
 
-## Featured projects
+## Selected software projects
 
 | Project | What it demonstrates |
 |---|---|
-| [Enterprise Office Network Lab](https://github.com/BARONWILLIAMS1/enterprise-office-network-lab) | Cisco Packet Tracer, DHCP, NAT, WAN/LAN configuration, routing, and connectivity testing |
-| [Packet Tracer Office Lab](https://github.com/BARONWILLIAMS1/packet-tracer-office-lab) | Office LAN design, router and switch setup, DHCP, and device connectivity |
-| [Cybersecurity & ICT Labs](https://github.com/BARONWILLIAMS1/cybersecurity-labs) | Nmap/Zenmap, Wireshark, Linux networking, and web-security practice |
-| [Networking Notes & Labs](https://github.com/BARONWILLIAMS1/networking-notes) | TCP/IP fundamentals, DNS, routing, interface configuration, and troubleshooting |
-| [OWASP Top 10 Notes](https://github.com/BARONWILLIAMS1/owasp-top-10-notes) | Learning notes on common web application security risks |
-| [Prefer Clean Hub](https://github.com/BARONWILLIAMS1/prefer-clean-hub) | Private Vite, React, TypeScript, shadcn/ui, and Tailwind CSS project; repository access is restricted |
+| [CodeByWilliams](https://github.com/BARONWILLIAMS1/Codebywilliams) | Next.js, TypeScript, GSAP scroll animations and responsive interactive interfaces |
+| Account management web app (private project) | Next.js and Supabase authentication, role-based administration, dashboards, realtime messaging, notifications and PWA support |
+| Prefer Clean Hub (private project) | React, TypeScript, Vite, Tailwind CSS, Supabase, service booking, authentication, dashboards and order tracking |
+| [ConvertHub](https://github.com/BARONWILLIAMS1/converthub-desktop-) | File conversion prototype built with React, Electron and Capacitor; Windows and Android build configurations |
+| [Central Investigation](https://github.com/zhiyuxaun-ops/Central-private-investigation-) | Responsive business website with server-side enquiry processing and email attachments |
 
-### Roblox game development — in progress
+More website projects, including Stephanol Studios, AgriProspere, Univery and a real estate platform, are showcased in my [portfolio](https://codebywilliams.vercel.app/work).
 
-**Flood Rescue Simulation**
+## Technical toolkit
 
-A Roblox experience focused on flood-response and rescue gameplay. I am developing this project in Roblox Studio with Luau. A public repository, gameplay footage, and feature breakdown will be added when they are ready to share.
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap, Vite and GSAP
+- **Backend & data:** Node.js, PHP, Python, Django, Supabase, SQL, MySQL and PostgreSQL
+- **Deployment & applications:** Git, GitHub, Vercel, Render, Electron, Capacitor and Azure Pipelines
+- **Security & networking:** OWASP Top 10, vulnerability analysis, Linux, Windows, Wireshark, Nmap, Cisco Packet Tracer, TCP/IP, DNS, DHCP, NAT and LAN/WAN configuration
 
-## Cybersecurity research
+## Cybersecurity & networking labs
 
-I maintain hands-on security labs and experiment with security tooling in controlled environments. Any testing or demonstrations are intended only for systems I own or have explicit authorization to assess.
+I document practical security and infrastructure exercises conducted in controlled or explicitly authorized environments.
 
-- [Cybersecurity Labs](https://github.com/BARONWILLIAMS1/cybersecurity-labs)
-- [OWASP Top 10 Notes](https://github.com/BARONWILLIAMS1/owasp-top-10-notes)
-- [BinarySaints security research tool](https://github.com/BARONWILLIAMS1/binarysaints) — experimental remote administration/testing tool; use only in an isolated lab or on explicitly authorized systems.
+- [Cybersecurity & ICT Labs](https://github.com/BARONWILLIAMS1/cybersecurity-labs) · [OWASP Top 10 Notes](https://github.com/BARONWILLIAMS1/owasp-top-10-notes)
+- [Enterprise Office Network Lab](https://github.com/BARONWILLIAMS1/enterprise-office-network-lab) · [Packet Tracer Office Lab](https://github.com/BARONWILLIAMS1/packet-tracer-office-lab) · [Networking Notes & Labs](https://github.com/BARONWILLIAMS1/networking-notes)
 
-## Certifications
+## Certifications & teaching
 
-- [CCEP Certificate](https://github.com/BARONWILLIAMS1/BARONWILLIAMS1/blob/main/certified_certificate.pdf)
 - [ISC2 Certified in Cybersecurity (CC)](https://github.com/BARONWILLIAMS1/BARONWILLIAMS1/blob/main/ISC2%20CERTIFICATION.pdf)
+- [CCEP Certificate](https://github.com/BARONWILLIAMS1/BARONWILLIAMS1/blob/main/certified_certificate.pdf)
 - [Cybersecurity & Web Security Training](https://github.com/BARONWILLIAMS1/BARONWILLIAMS1/blob/main/IMG_20260104_193914.jpg)
+- **Webcapz Technologies** — web development, cybersecurity fundamentals, OWASP Top 10 and secure coding instruction.
 
-## Teaching
+## Currently exploring
 
-**Webcapz Technologies**
-- Web development instruction
-- Cybersecurity fundamentals
-- OWASP Top 10 and secure-coding concepts
+**Flood Rescue Simulation** — a Roblox Studio/Luau game in development. A public demo and source repository are not yet available.
 
-## Find me
+## Let's connect
 
-- **GitHub:** [@BARONWILLIAMS1](https://github.com/BARONWILLIAMS1)
+- **Portfolio:** [codebywilliams.vercel.app](https://codebywilliams.vercel.app/)
 - **LinkedIn:** [Williams Millionaire](https://www.linkedin.com/in/williams-millionaire-b771953a6)
-- **Email:** williamsmillionaire9@gmail.com
+- **Email:** [williamsmillionaire9@gmail.com](mailto:williamsmillionaire9@gmail.com)
 
 ---
 
-*I keep learning, documenting practical work, and building projects. Repository descriptions reflect work that is available or clearly marked as in progress.*
+*Public repositories, private projects and prototypes are clearly identified. I'm always open to discussing a new build or collaboration.*
